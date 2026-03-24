@@ -71,6 +71,12 @@ Kbot is Kai's personal AI assistant, running on OpenClaw. I handle RevOps automa
 
 ---
 
+## 📎 Quick Links
+
+- [Salesforce Merge Rules](MERGE-RULES.md)
+
+---
+
 ## 📝 Changelog
 
 | Date | Change |
